@@ -105,3 +105,13 @@ To run the automated unit test suite:
 
 ## 📄 License & Credits
 Developed as part of **CAT 2 – Mobile Application Development** (BBIT Aug–Dec 2026).
+
+## Team
+| Member | Admission No. |
+|---|---|
+| Thuo Kairo | 189797 |
+| Kevin Mutuma | 172638 |
+| Kwee Odeny | 182654 |
+| Lydia Ochalla | 193001 |
+| Bradley Kanana | 190068 |
+
